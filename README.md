@@ -13,13 +13,16 @@
   <a href="https://github.com/Shivraj098">
     <img src="https://img.shields.io/badge/GitHub-Shivraj098-181717?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
+  <a href="https://www.linkedin.com/in/shivraj-singh015/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
 </p>
 
 </div>
 
 ---
 
-## A little about me
+## 👨‍💻 A little about me
 
 I'm a Full Stack Developer who enjoys building things that solve actual problems — from the first UI component to the backend systems powering it.
 
@@ -29,110 +32,11 @@ I'm particularly interested in **backend engineering, system design, and buildin
 
 When I'm not debugging something, I'm probably building another project or figuring out a better way to build the last one. 🙂
 
-- 💻 Building full-stack applications with TypeScript and JavaScript.
+- 💻 Building full-stack applications with JavaScript and TypeScript.
 - ⚙️ Interested in backend architecture, APIs, databases, and distributed systems.
 - 🤖 Exploring practical AI integration in real-world applications.
-- 📚 Constantly improving my engineering fundamentals.
-- 🎯 Currently focused on becoming a better software engineer through hands-on building.
-
----
-
-## Things I've been building
-
-A few projects that represent the kind of engineering I enjoy:
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🎨 [Realtime Canvas](https://github.com/Shivraj098/Realtime-Canvas)
-
-A collaborative whiteboard built around real-time synchronization.
-
-- WebSocket-based communication
-- Conflict resolution and operation ordering
-- Reconnection and state recovery
-- Persistent operation logging
-
-**Focus:** Real-time systems & distributed state.
-
-</td>
-<td width="50%" valign="top">
-
-### 🧠 [Inferrio](https://github.com/Shivraj098/Inferrio)
-
-An LLM cost optimization tool that analyzes workloads and estimates potential savings.
-
-- Deterministic cost calculations
-- AI-powered workload intake
-- Model routing and caching strategies
-- Shareable optimization reports
-
-**Focus:** Practical AI integration & backend logic.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🎓 [JoinEazy](https://github.com/Shivraj098/JoinEazy-Task01)
-
-A platform for coordinating courses, groups, and student assignments.
-
-- Role-based access
-- Professor and student workflows
-- Group creation and management
-- Assignment submission flows
-
-**Focus:** Full-stack application architecture.
-
-</td>
-<td width="50%" valign="top">
-
-### 🔐 [AuthStack](https://github.com/Shivraj098/AuthStack)
-
-An authentication platform exploring secure identity and session management.
-
-- JWT rotation
-- OAuth 2.0 with PKCE
-- TOTP multi-factor authentication
-- Session management and audit logging
-
-**Focus:** Authentication & application security.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🤝 [DealRoom](https://github.com/Shivraj098/dealroom)
-
-A platform connecting founders and investors through structured workflows.
-
-- Founder and investor experiences
-- Startup discovery
-- Private diligence rooms
-- Real-time messaging
-
-**Focus:** Full-stack product development.
-
-</td>
-<td width="50%" valign="top">
-
-### ✅ [TaskFlow](https://github.com/Shivraj098/task-manager)
-
-A team task management application with collaborative features.
-
-- Team and task workflows
-- Real-time updates
-- Database-backed application state
-- Collaborative project management
-
-**Focus:** Product engineering & real-time features.
-
-</td>
-</tr>
-</table>
+- 🧩 Enjoy working on problems involving application architecture and engineering fundamentals.
+- 🎯 Currently focused on growing as a Full Stack Engineer and exploring software engineering opportunities.
 
 ---
 
@@ -172,30 +76,190 @@ A team task management application with collaborative features.
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white"/>
+  <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
 </p>
 
 ---
 
-## 📈 A little GitHub activity
+## 🔧 Tools I've built
 
-<div align="center">
+Not every project needs to be a full-scale application. I also enjoy building focused tools that solve specific engineering or product problems.
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Shivraj098&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub Stats"/>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shivraj098&layout=compact&hide_border=true&theme=transparent" alt="Most Used Languages"/>
+<h3>🧠 <a href="https://github.com/Shivraj098/Inferrio">Inferrio</a></h3>
 
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shivraj098&theme=github-compact&hide_border=true" alt="GitHub Activity Graph"/>
+**LLM Cost Optimizer**
 
-</div>
+A tool that helps teams understand their LLM spending and explore ways to reduce inference costs.
+
+- Workload analysis and cost estimation
+- AI-powered natural-language intake
+- Model routing and caching strategies
+- Batch optimization and committed discounts
+- Deterministic savings calculations
+- Shareable optimization reports
+
+**Built with:** Next.js, TypeScript, PostgreSQL, Supabase, Gemini
+
+</td>
+<td width="50%" valign="top">
+
+<h3>📊 <a href="https://github.com/Shivraj098/RoundQuanta">RoundQuanta</a></h3>
+
+**System Design & Capacity Planning Tool**
+
+A workload estimation tool designed to make early-stage system design calculations more approachable.
+
+- Throughput estimation
+- Bandwidth calculations
+- Storage estimation
+- Cache sizing
+- Scenario-based capacity planning
+- Explicit assumptions behind calculations
+
+**Built with:** React, TypeScript, Vite
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🚀 Projects I've worked on
+
+These are some of the larger applications I've built while exploring different areas of full-stack development, backend engineering, and system design.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🎨 <a href="https://github.com/Shivraj098/Realtime-Canvas">Realtime Canvas</a></h3>
+
+**Collaborative Real-time Whiteboard**
+
+A collaborative whiteboard focused on synchronization, operation ordering, and recovering state across reconnects.
+
+- WebSocket-based communication
+- Server-authoritative operation ordering
+- Field-level conflict resolution
+- Persistent operation logging
+- Reconnection and state recovery
+
+**Focus:** Real-time systems & distributed state.
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🎓 <a href="https://github.com/Shivraj098/JoinEazy-Task01">JoinEazy</a></h3>
+
+**Course & Assignment Coordination Platform**
+
+A platform for coordinating courses, groups, professors, students, and assignment submissions.
+
+- Role-based access control
+- Professor and student workflows
+- Group creation and management
+- Assignment submission flows
+- PostgreSQL-backed data model
+
+**Focus:** Full-stack architecture & relational data modeling.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🔐 <a href="https://github.com/Shivraj098/AuthStack">AuthStack</a></h3>
+
+**Authentication & Identity Management**
+
+An authentication platform exploring secure identity, session management, and access control.
+
+- JWT rotation
+- OAuth 2.0 with PKCE
+- TOTP multi-factor authentication
+- Session management
+- Audit logging and rate limiting
+
+**Focus:** Backend security & authentication architecture.
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🤝 <a href="https://github.com/Shivraj098/dealroom">DealRoom</a></h3>
+
+**Founder-Investor Platform**
+
+A platform designed to connect founders and investors through structured discovery and collaboration workflows.
+
+- Founder and investor experiences
+- Startup discovery
+- Private due-diligence rooms
+- Role-aware access
+- Real-time messaging
+
+**Focus:** Full-stack product engineering & real-time communication.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>✅ <a href="https://github.com/Shivraj098/task-manager">TaskFlow</a></h3>
+
+**Team Collaboration & Task Management**
+
+A team collaboration platform built around task management and real-time synchronization.
+
+- Team and task workflows
+- Collaborative project management
+- Real-time updates
+- Database-backed application state
+
+**Focus:** Product engineering & collaborative features.
+
+</td>
+<td width="50%" valign="top">
+
+<h3>💡 More experiments</h3>
+
+I also enjoy working on smaller experiments, prototypes, and ideas that help me explore new technologies and understand engineering concepts through implementation.
+
+You can find more of them in my repositories.
+
+<br/>
+
+<a href="https://github.com/Shivraj098?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/>
+</a>
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 🤝 Let's connect
 
-I'm always open to connecting with developers, discussing interesting engineering problems, and exploring opportunities to build useful things together.
+I'm always happy to connect with developers, exchange ideas, discuss interesting engineering problems, or explore opportunities to build something meaningful.
 
 <div align="center">
+
+<a href="mailto:YOUR_EMAIL_ADDRESS">
+  <img src="https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="https://www.linkedin.com/in/shivraj-singh015/">
+  <img src="https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://github.com/Shivraj098">
+  <img src="https://img.shields.io/badge/GitHub-Follow_my_work-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+<br/><br/>
 
 **Thanks for stopping by!**
 
